@@ -101,7 +101,6 @@ int main(int argc, char *argv[]) {
     } 
 
     GError *error = NULL;
-    char *op = NULL;
     const char *mountpoint = argv[1];
 
     printf("Welcome to sPod, simple Pod\n");
@@ -119,16 +118,16 @@ int main(int argc, char *argv[]) {
     if (argc == 2) {
         while(1) {
         	printf("> ");
-        	op = read_string();
-            execute(op, itdb);
+        	char *op = read_string();
+        	if (!op) break;
+           	execute(op, itdb);
+       		free(op);
         }
     } else if (argc == 3) {
-    	op = argv[2];
-        execute(op, itdb);
+    	execute(argv[2], itdb);
     }
     
     itdb_free(itdb);
-    free(op);
 
     return 0;
 }
