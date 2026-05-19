@@ -4,8 +4,8 @@ LDFLAGS = `pkg-config --libs libgpod-1.0 glib-2.0`
 
 all: spod
 
-spod: main.c
-	$(CC) $(CFLAGS) main.c -o spod $(LDFLAGS)
+spod: spod.c spod.h
+	$(CC) $(CFLAGS) spod.c -o spod $(LDFLAGS)
 
 clean:
 	rm -f spod
