@@ -14,7 +14,7 @@ void execute(const char *action, Itdb_iTunesDB *itdb) {
 	if (strcmp(action, "info") == 0) {
 		info(itdb);
 	} else if (strcmp(action, "exit") == 0) {
-		printf("Goodbye\n");
+		printf("Goodbye, have a great day!\n");
         exit(EXIT_SUCCESS);
     } else {
         printf("Invalid operation.\n");
@@ -44,8 +44,6 @@ char *read_string() {
 }
 
 void info(Itdb_iTunesDB *itdb) {
-    printf("Info operation selected\n");
-
     int w_art = 6, w_tit = 5, w_alb = 5; 
 
     for (GList *l = itdb->tracks; l != NULL; l = l->next) {
