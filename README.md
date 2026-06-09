@@ -15,15 +15,12 @@ C and [libgpod](https://github.com/fadingred/libgpod). Hopefully I'll expand thi
 
 Run `make`, then run `./spod`, no `make install` atm. `make clean` is available tho.
 
-Usage: `./spod <ipod_mount_point> [operation]`. Omit `operation` to use it in interactive mode
+Usage: `./spod <ipod_mount_point>`.
 
-Current supported operations are:
-- `exit`: well, duh
-- `info`: dumps the current songs in the iPod (along with their Artist, Album and Duration)
+For now, only the Song and Info tabs are supported, more support to come
 
 ### Supported devices
 
-As I only have a 4th gen iPod Shuffle, I'm very limited on the things I can do. The project is also in very early stages, so, yeah, no warranties and no support whatsoever.  Feel free to send a pull request if your different-model iPod works
-
 Known to be (somewhat) working devices:
 - [iPod Shuffle 4th generation](https://support.apple.com/en-us/112422)
+- [iPod Mini](https://support.apple.com/en-la/112317)
