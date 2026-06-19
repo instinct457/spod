@@ -1,7 +1,9 @@
 ![](screenshot.png)
 spod - simple pod
 
-WIP - Semi-suckless (If that does even mean anything) iPod CLI manager, written for Linux, on Linux
+WIP - Simple iPod TUI manager, written for Linux, on Linux
+
+(The screenshot is outdated)
 
 ### Why
 
@@ -9,7 +11,7 @@ I mean iTunes is a mess and [gtkpod](https://github.com/trinitonesounds/gtkpod) 
 
 ### How
 
-C and [libgpod](https://github.com/fadingred/libgpod). Hopefully I'll expand this section.
+C and [libgpod](https://github.com/fadingred/libgpod) and ncurses. Hopefully I'll expand this section.
 
 ### How to
 
